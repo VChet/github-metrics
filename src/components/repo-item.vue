@@ -104,7 +104,7 @@
       <!-- Last update -->
       <div class="repo__footer-updated">
         <icon-clock />
-        {{ dayjs(repo.updated_at).fromNow() }}
+        {{ dayjs(repo.pushed_at).fromNow() }}
       </div>
       <!-- Badges -->
       <div v-if="settings.displayBadges && hasBadges">

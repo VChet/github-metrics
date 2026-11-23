@@ -72,7 +72,7 @@ function sort(option: SortOption): void {
       case "stars": return b.stargazers_count - a.stargazers_count;
       case "forks": return b.forks_count - a.forks_count;
       case "issues": return b.open_issues_count - a.open_issues_count;
-      case "update": return dayjs(b.updated_at).diff(dayjs(a.updated_at));
+      case "update": return dayjs(b.pushed_at).diff(dayjs(a.pushed_at));
       case "language":
         return (a.language && b.language) ?
           a.language.localeCompare(b.language) :
