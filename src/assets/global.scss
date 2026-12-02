@@ -29,7 +29,10 @@ html {
   }
 }
 #app {
-  margin: 1rem 0 3rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+  padding-block: 1rem 3rem;
 }
 h1,
 h2,

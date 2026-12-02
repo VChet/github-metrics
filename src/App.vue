@@ -51,6 +51,8 @@ const selectedTab = computed<Tab["value"]>({
 <style lang="scss">
 .main-container {
   display: grid;
+  flex: 1;
   gap: 1.5rem;
+  align-content: start;
 }
 </style>
