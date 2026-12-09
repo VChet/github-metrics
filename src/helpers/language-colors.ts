@@ -33,6 +33,7 @@ function normalizeLanguageName(name: string): string {
     .replace(/\*/g, "star")
     .replace(/\./g, "dot")
     .replace(/ /g, "-")
+    .replace(/\//g, "\\/")
     .toLowerCase()
     .trim();
 }
@@ -45,7 +46,8 @@ async function main() {
   const { code } = await stylelint.lint({ code: css, fix: true });
   if (!code) throw new Error("Failed to lint CSS");
 
-  await writeFile(OUTPUT_PATH, code, "utf8");
+  const output = code.endsWith("\n") ? code : `${code}\n`;
+  await writeFile(OUTPUT_PATH, output, "utf8");
   console.info(`Generated ${cssArray.length} CSS classes`);
 }
 
