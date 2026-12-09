@@ -23,7 +23,11 @@ function getRouteName(node: TreeNode): string {
 // https://vitejs.dev/config
 export default defineConfig({
   plugins: [
-    VueRouter({ dts: "./src/types/lib/typed-router.ts", getRouteName }),
+    VueRouter({
+      dts: "./src/types/lib/typed-router.ts",
+      caseSensitive: true, // remove in vue-router@6,
+      getRouteName
+    }),
     Vue(),
     VitePWA(PWA_OPTIONS)
   ],

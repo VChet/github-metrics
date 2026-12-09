@@ -31,6 +31,8 @@
 .language-applescript { background-color: #101f1f; }
 .language-arc { background-color: #aa2afe; }
 .language-arkts { background-color: #0080ff; }
+.language-arm-assembly { background-color: #eeb; }
+.language-artistic-style-configuration { background-color: #8ea8ff; }
 .language-asciidoc { background-color: #73a0c5; }
 .language-aspdotnet { background-color: #9400ff; }
 .language-aspectj { background-color: #a957b0; }
@@ -51,6 +53,7 @@
 .language-baml { background-color: #a855f7; }
 .language-basic { background-color: #f00; }
 .language-batchfile { background-color: #c1f12e; }
+.language-bbc-basic { background-color: #049; }
 .language-bbcode { background-color: #caff42; }
 .language-beef { background-color: #a52f4e; }
 .language-bend { background-color: #8b83b5; }
@@ -102,6 +105,7 @@
 .language-clean { background-color: #3f85af; }
 .language-click { background-color: #e4e6f3; }
 .language-clips { background-color: #00a300; }
+.language-clle { background-color: #00c0c0; }
 .language-clojure { background-color: #db5855; }
 .language-closure-templates { background-color: #0d948f; }
 .language-cloud-firestore-security-rules { background-color: #ffa000; }
@@ -114,6 +118,7 @@
 .language-collada { background-color: #f1a42b; }
 .language-common-lisp { background-color: #3fb68b; }
 .language-common-workflow-language { background-color: #b5314c; }
+.language-compact { background-color: #3d6bfc; }
 .language-component-pascal { background-color: #b0ce4e; }
 .language-cooklang { background-color: #e15a29; }
 .language-cql { background-color: #006091; }
@@ -138,9 +143,12 @@
 .language-darcs-patch { background-color: #8eff23; }
 .language-dart { background-color: #00b4ab; }
 .language-daslang { background-color: #d3d3d3; }
+.language-dataflex { background-color: #ff5f1f; }
 .language-dataweave { background-color: #003a52; }
+.language-dax { background-color: #f7e17c; }
 .language-debian-package-control-file { background-color: #d70751; }
 .language-denizenscript { background-color: #fbee96; }
+.language-device-modeling-language { background-color: #0068b5; }
 .language-dhall { background-color: #dfafff; }
 .language-directx-3d-file { background-color: #aace60; }
 .language-dm { background-color: #447265; }
@@ -169,6 +177,7 @@
 .language-elvish-transcript { background-color: #5b5; }
 .language-emacs-lisp { background-color: #c065db; }
 .language-emberscript { background-color: #fff4f3; }
+.language-env-spec { background-color: #f59956; }
 .language-eq { background-color: #a78649; }
 .language-erlang { background-color: #b83998; }
 .language-euphoria { background-color: #ff790b; }
@@ -255,6 +264,7 @@
 .language-hcl { background-color: #844fba; }
 .language-hip { background-color: #4f3a4f; }
 .language-hiveql { background-color: #dce200; }
+.language-hlasm { background-color: #2ba84a; }
 .language-hlsl { background-color: #aace60; }
 .language-hocon { background-color: #9ff8ee; }
 .language-holyc { background-color: #ffefaf; }
@@ -279,6 +289,7 @@
 .language-imagej-macro { background-color: #9af; }
 .language-imba { background-color: #16cec6; }
 .language-imhex-pattern-language { background-color: #3a6be0; }
+.language-indent-profile { background-color: #54463a; }
 .language-ini { background-color: #d1dbe0; }
 .language-inno-setup { background-color: #264b99; }
 .language-io { background-color: #a9188d; }
@@ -359,6 +370,7 @@
 .language-logtalk { background-color: #295b9a; }
 .language-lolcode { background-color: #c90; }
 .language-lookml { background-color: #652b81; }
+.language-lsfusion { background-color: #2dc1f7; }
 .language-lsl { background-color: #3d9970; }
 .language-lua { background-color: #000080; }
 .language-luau { background-color: #00a2ff; }
@@ -366,6 +378,7 @@
 .language-macaulay2 { background-color: #d8ffff; }
 .language-makefile { background-color: #427819; }
 .language-mako { background-color: #7e858d; }
+.language-maple { background-color: #00476d; }
 .language-markdown { background-color: #083fa1; }
 .language-marko { background-color: #42bff2; }
 .language-mask { background-color: #f97732; }
@@ -415,7 +428,7 @@
 .language-netlinxperb { background-color: #747faa; }
 .language-netlogo { background-color: #ff6375; }
 .language-newlisp { background-color: #87aed7; }
-.language-nextflow { background-color: #3ac486; }
+.language-nextflow { background-color: #0dc09d; }
 .language-nginx { background-color: #009639; }
 .language-nickel { background-color: #e0c3fc; }
 .language-nim { background-color: #ffc200; }
@@ -475,6 +488,7 @@
 .language-pip-requirements { background-color: #ffd343; }
 .language-pkg-config { background-color: #2b5e82; }
 .language-pkl { background-color: #6b9543; }
+.language-pl/i { background-color: #0f62fe; }
 .language-plantuml { background-color: #fbbd16; }
 .language-plpgsql { background-color: #336790; }
 .language-plsql { background-color: #dad8d8; }
@@ -566,9 +580,12 @@
 .language-shell { background-color: #89e051; }
 .language-shellcheck-config { background-color: #cecfcb; }
 .language-shen { background-color: #120f14; }
+.language-silverstripe-templates { background-color: #005ae1; }
 .language-simple-file-verification { background-color: #c9bfed; }
 .language-singularity { background-color: #64e6ad; }
 .language-sip { background-color: #4e8d83; }
+.language-skip { background-color: #dea584; }
+.language-skript { background-color: #ff9800; }
 .language-slang { background-color: #1fbec9; }
 .language-slash { background-color: #007eff; }
 .language-slice { background-color: #003fa2; }
@@ -657,11 +674,13 @@
 .language-vento { background-color: #ff0080; }
 .language-verilog { background-color: #b2b7f8; }
 .language-verse { background-color: #518ef8; }
+.language-veryl { background-color: #27a357; }
 .language-vespa-schema-definition { background-color: #61d790; }
 .language-vhdl { background-color: #adb2cb; }
 .language-vim-help-file { background-color: #199f4b; }
 .language-vim-script { background-color: #199f4b; }
 .language-vim-snippet { background-color: #199f4b; }
+.language-vim9-script { background-color: #007030; }
 .language-visual-basic-dotnet { background-color: #945db7; }
 .language-visual-basic-6dot0 { background-color: #2c6353; }
 .language-volt { background-color: #1f1f1f; }
