@@ -1,11 +1,6 @@
 minimumReleaseAge: 0
 minimumReleaseAgeExcludePrune: true
 trustPolicy: no-downgrade
-
-publicHoistPattern:
-  - "@vite-pwa/workbox-swkit"
-  - "@vite-pwa/workbox-window"
-
 ignoreScripts: true
 shellEmulator: true
 pmOnFail: ignore
